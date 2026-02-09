@@ -50,7 +50,7 @@ export default function Landing() {
           <Button
             size="lg"
             className="mt-8 gap-2 rounded-full px-8 text-base font-semibold shadow-lg shadow-primary/25"
-            onClick={() => navigate("/feed")}
+            onClick={() => navigate("/auth")}
           >
             Get Started
             <ArrowRight className="h-4 w-4" />
